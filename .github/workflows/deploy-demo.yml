@@ -34,8 +34,8 @@ jobs:
         run: npm ci
       - name: Link local theme
         run: |
-          mkdir -p demo/themes
           rm -rf demo/themes/lovemiaow
+          mkdir -p demo/themes/lovemiaow
           cp -R layout scripts source _config.yml demo/themes/lovemiaow/
       - name: Build demo
         working-directory: demo
