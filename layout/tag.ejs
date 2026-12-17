@@ -1,0 +1,7 @@
+<h1>标签：<%= page.tag %></h1>
+<ul class="post-list">
+  <% page.posts.each(function (post) { %>
+    <li><time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'YYYY-MM-DD') %></time> <a href="<%= url_for(post.path) %>"><%= post.title %></a></li>
+  <% }); %>
+</ul>
+<%- paginator({ prev_text: '上一页', next_text: '下一页' }) %>

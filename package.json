@@ -1,0 +1,38 @@
+{
+  "name": "hexo-theme-lovemiaow",
+  "version": "1.0.0",
+  "description": "A Docute-inspired Hexo theme for personal notes and documentation, with a year-grouped sidebar and Obsidian-friendly Markdown.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "tools",
+    "layout",
+    "scripts",
+    "source",
+    "_config.yml",
+    "LICENSE",
+    "THIRD-PARTY-LICENSES.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/loveMiaoW/hexo-theme-lovemiaow.git"
+  },
+  "keywords": [
+    "hexo",
+    "hexo-theme",
+    "notes",
+    "documentation",
+    "sidebar",
+    "markdown",
+    "obsidian",
+    "responsive",
+    "dark-mode"
+  ],
+  "license": "Unlicense",
+  "engines": {
+    "hexo": ">=7.0.0"
+  },
+  "scripts": {
+    "test": "node tools/test.js"
+  }
+}

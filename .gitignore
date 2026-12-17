@@ -1,0 +1,10 @@
+node_modules/
+public/
+db.json
+demo/node_modules/
+demo/public/
+demo/themes/
+demo/db.json
+*.tgz
+.DS_Store
+*.log

@@ -1,0 +1,32 @@
+# hexo-theme-lovemiaow
+# 所有配置均可按项目需要删改。
+
+# 顶部导航。外部链接会原样保留。
+nav:
+  - title: 首页
+    link: /
+  - title: 归档
+    link: /archives/
+  - title: GitHub
+    link: https://github.com/loveMiaoW/hexo-theme-lovemiaow
+
+# 是否默认折叠侧边栏中的年份分组
+sidebar_collapse: true
+# 是否在文章标题前添加 MMDD_ 日期前缀
+sidebar_date_prefix: true
+# 首页正文使用站点 _config.yml 的 description（找不到 welcome 页面时）
+home_description: 简洁的个人笔记本与知识文档。
+
+# Canvas 动态线条背景
+background:
+  enabled: true
+  count: 99
+  color: '0,0,0'
+  opacity: 0.5
+
+# 文章访问统计（通过 Busuanzi 接口，需要公网域名；不影响静态页面生成）
+visitor_count:
+  enabled: true
+
+# 代码高亮语言提示
+highlight_languages: javascript java cpp python json bash php html css sql typescript go

@@ -1,0 +1,10 @@
+<% var posts = page.posts || []; %>
+<h1><%= page.title || '归档' %></h1>
+<% if (page.year) { %><p><%= page.year %></p><% } %>
+<% if (page.month) { %><p><%= page.month %></p><% } %>
+<ul class="post-list">
+  <% posts.forEach(function (post) { %>
+    <li><time datetime="<%= date_xml(post.date) %>"><%= date(post.date, 'YYYY-MM-DD') %></time> <a href="<%= url_for(post.path) %>"><%= post.title %></a></li>
+  <% }); %>
+</ul>
+<%- paginator({ prev_text: '上一页', next_text: '下一页' }) %>

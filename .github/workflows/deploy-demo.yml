@@ -1,0 +1,49 @@
+name: Deploy theme preview
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'demo/**'
+      - 'layout/**'
+      - 'scripts/**'
+      - 'source/**'
+      - '_config.yml'
+      - '.github/workflows/deploy-demo.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-demo
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: demo/package-lock.json
+      - name: Install demo dependencies
+        working-directory: demo
+        run: npm ci
+      - name: Link local theme
+        run: |
+          rm -rf demo/themes
+          mkdir -p demo/themes
+          cp -R layout scripts source _config.yml demo/themes/lovemiaow/
+      - name: Build demo
+        working-directory: demo
+        run: npm run build
+      - name: Deploy preview to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: demo/public
+          publish_branch: gh-pages
+          force_orphan: true

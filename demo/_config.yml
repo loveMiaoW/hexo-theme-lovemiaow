@@ -1,0 +1,23 @@
+title: hexo-theme-lovemiaow
+subtitle: 个人笔记本与知识文档主题
+description: Docute 风格的 Hexo 主题，支持年份目录、深浅色模式与 Obsidian 提示块。
+author: loveMiaoW
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://lovemiaow.github.io/hexo-theme-lovemiaow
+root: /hexo-theme-lovemiaow/
+theme: lovemiaow
+new_post_name: :title.md
+post_asset_folder: false
+per_page: 10
+marked:
+  gfm: true
+  breaks: false
+highlight:
+  enable: true
+  line_number: true
+  auto_detect: false
+deploy:
+  type: git
+  repo: https://github.com/loveMiaoW/hexo-theme-lovemiaow.git
+  branch: gh-pages

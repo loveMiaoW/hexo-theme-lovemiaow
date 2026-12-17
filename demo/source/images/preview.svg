@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640">
+  <rect width="1200" height="640" fill="#f4f8fb"/>
+  <rect x="50" y="45" width="1100" height="550" rx="14" fill="#fff" stroke="#dbe6ee"/>
+  <path d="M50 105H1150" stroke="#dbe6ee"/>
+  <text x="85" y="82" font-family="sans-serif" font-size="22" fill="#42b983">hexo-theme-lovemiaow</text>
+  <path d="M315 105V595" stroke="#dbe6ee"/>
+  <text x="85" y="160" font-family="sans-serif" font-size="20" fill="#36434d">2026</text>
+  <rect x="70" y="185" width="220" height="38" rx="6" fill="#eaf7f1"/>
+  <text x="85" y="211" font-family="sans-serif" font-size="16" fill="#42b983">1217_Markdown</text>
+  <text x="85" y="255" font-family="sans-serif" font-size="16" fill="#36434d">1216_配置指南</text>
+  <text x="85" y="298" font-family="sans-serif" font-size="16" fill="#36434d">1215_图片与代码</text>
+  <text x="85" y="350" font-family="sans-serif" font-size="20" fill="#36434d">2025</text>
+  <text x="85" y="392" font-family="sans-serif" font-size="16" fill="#36434d">0825_知识笔记</text>
+  <text x="370" y="170" font-family="sans-serif" font-size="34" fill="#36434d">Markdown 与 Obsidian</text>
+  <rect x="370" y="220" width="740" height="95" rx="8" fill="#f3faf7"/>
+  <rect x="370" y="220" width="5" height="95" fill="#42b983"/>
+  <text x="395" y="257" font-family="sans-serif" font-size="18" fill="#42b983">NOTE 自动生成的标题</text>
+  <text x="395" y="289" font-family="sans-serif" font-size="17" fill="#52606d">简洁的界面，让内容成为主角。</text>
+  <rect x="370" y="345" width="740" height="125" rx="8" fill="#202b35"/>
+  <text x="395" y="382" font-family="monospace" font-size="17" fill="#7fd1ae">function greet(name) {</text>
+  <text x="395" y="414" font-family="monospace" font-size="17" fill="#d7e1e8">  return `Hello, ${name}!`;</text>
+  <text x="395" y="446" font-family="monospace" font-size="17" fill="#7fd1ae">}</text>
+</svg>
