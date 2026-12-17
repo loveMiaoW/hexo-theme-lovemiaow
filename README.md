@@ -2,7 +2,7 @@
 
 一个受 [Docute](https://docute.js.org/) 启发的 Hexo 主题，适合个人笔记本、知识文档和中文博客。
 
-[官方主题页](https://hexo.io/themes/) · [在线预览](https://lovemiaow.github.io/hexo-theme-lovemiaow/) · [问题反馈](https://github.com/loveMiaoW/hexo-theme-lovemiaow/issues)
+[官方主题页](https://hexo.io/themes/) · [在线预览](https://lovemiaow.github.io/hexo-theme-lovemiaow/) · [问题反馈](https://github.com/loveMiaoW/hexo-theme-lovemiaow/issues)· [我的博客日记](https://lovemiaow.github.io/)
 
 ![hexo-theme-lovemiaow 预览](docs/screenshots/hexo-theme-lovemiaow.png)
 
